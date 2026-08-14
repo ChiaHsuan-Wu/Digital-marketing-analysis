@@ -1,6 +1,6 @@
 # Digital-marketing-analysis
 A data analysis project predicting digital marketing conversion rates and providing business insights.
-# 📊 Digital Marketing Conversion Analysis & A/B Testing
+# Digital Marketing Conversion Analysis & A/B Testing
 
 ## Project Overview
 This project analyzes a digital marketing dataset containing 8,000 customer records to identify the key drivers of marketing conversions. Moving beyond basic descriptive statistics, this analysis utilizes Exploratory Data Analysis (EDA), customer profiling, and A/B testing to generate actionable business recommendations. 
